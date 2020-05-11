@@ -1,0 +1,1 @@
+I purchased my Ender 3 Pro from Comgrow on Amazon on July 15th 2019.
