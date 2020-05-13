@@ -1,0 +1,87 @@
+# Overview
+
+The stock Ender 3 Pro is moderately loud, and it's not easy to sleep in the same room with it. I modded my E3Pro in order to make it much more bearable to be in the same room with. Its current state is a nice white noise generator, even at night.
+
+I tackled the this in the following order:
+
+1. Mainboard
+2. Hotend Fan
+3. Electronics box Fan
+4. PSU Fan
+5. Vibration dampening feet
+
+## Mainboard
+
+The stock mainboard is *loud*, and makes lots of robot-y printer noises when the bed and hotend moves around. The reason for this is due to the stock stepper motor drivers. A new mainboard with better drivers is an easy solution to make the printer movements much quieter. 
+
+I opted for the [TH3D EZBoard Lite](https://www.th3dstudio.com/product/ezboard-lite/).
+
+1. Drop-in replacement for the Ender 3 (and other printers).
+2. TMC 2208 stepper drivers (with support for both Stealthchop and Spreadcycle stepper modes)
+3. 32-bit CPU
+4. Filament sensor header (for TH3D EZOUT)
+5. Support for TH3D EZABL
+
+Popular alternatives are the SKR Mini E3.
+
+Having the X and Y axis in Stealthchop nearly eliminates all movement noises from the printer! At this point, the fans are the noisiest part of the printer. I tackled those next.
+
+## Cooling
+
+### Currently used fans:
+
+|  Part | Item | Price | Item Notes | Picture | User Notes |
+| --- | --- | --- | --- | --- | --- |
+|  Fan - Hotend | [4020 Sunon 21 dBA 24V fan](https://www.mouser.com/ProductDetail/369-MF40202V21UA99 "4020 Sunon 21 dBA 24V fan") | $7.30 | MFR#: MF40202V2-1000U-A99 | https://imgur.com/h5krssT | Pretty quiet, lots of air flow. Requires 4020 compatible hotend shroud. |
+|  Fan - Parts Cooling | [5215 Sanyo Denki 24V fan](https://www.mouser.com/ProductDetail/109BC24GC7-1 "5215 Sanyo Denki 24V fan") | $10.99 | MFR#: 109BC24GC7-1 | https://imgur.com/ib3kUG7 | Lots of air flow. Fits 5015 hotend shrouds without a problem. |
+|  Fan - Electronics Box | [4010 Orion 25 dBA 24V fan](https://www.mouser.com/ProductDetail/670-OD401024HB "4010 Orion 25 dBA 24V fan") | $10.78 | MFR#: OD4010-24HB |  | Moderately loud, definitely loudest part of my printer. The 20 dBA fan would be a better alternative. |
+|  Fan - PSU | [92mm Noctua NF-B9 Redux 1600 RPM Fan 3-Pin](https://smile.amazon.com/gp/product/B00KF7OMTI/ "92mm Noctua NF-B9 Redux 1600 RPM Fan 3-Pin") | $10.95 |  | https://i.imgur.com/PrmmrKM.jpg | Super quiet. Replaced stock 12V PSU fan |
+
+From my research, the stock fans are pretty junk, and tend to fail over the course of a few months. I opted to replace them all after about a month. I also couldn't find any specifications on the fans.
+
+### List of different fans and their specifications:
+
+|  Manufacturer | Model | Size (HxDxW) | Bearing | Voltage | RPM | dBA | Airflow (CFM) | Airflow (m^3/h) | Static Pressure (H2O - inches) | Static Pressue (H2O - mm) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  Sunon | [MF40202V2-1000U-A99](https://www.mouser.com/ProductDetail/369-MF40202V21UA99 "MF40202V2-1000U-A99") | 40x20x40mm | Vapo | 24 | 6000 | 21 | 7.7 | 13.0823 | 0.17 | 4.318 |
+|  Orion | [OD4010-24HB](https://www.mouser.com/ProductDetail/670-OD401024HB "OD4010-24HB") | 40x10x40mm | Dual Ball | 24 | 6000 | 25 | 7 | 11.893 | 0.1 | 2.54 |
+|  Orion | [OD4010-24MB](https://www.mouser.com/ProductDetail/OD4010-24MB "OD4010-24MB") | 40x10x40mm | Dual Ball | 24 | 4800 | 20 | 6 | 10.194 | 0.08 | 2.032 |
+|  Noctua | [NF-A4-x10 PWM](https://noctua.at/en/products/fan/nf-a4x20-flx "NF-A4-x10 PWM") | 40x10x40mm | SSO2 | 12 | 5000 | 19.6 | 5.24 | 8.9 | 0.077 | 1.95 |
+|  Noctua | [NF-A4x20 FLX](https://noctua.at/en/products/fan/nf-a4x10-pwm "NF-A4x20 FLX") | 40x20x40mm | SSO2 | 12 | 5000 | 14.9 | 5.53 | 9.4 | 0.089 | 2.26 |
+|  Sanyo Denki | [109BC24GC7-1](https://www.mouser.com/ProductDetail/109BC24GC7-1 "109BC24GC7-1") | 52x52x15mm | Ball | 24 | 6200 | 43 | 4.4 | 7.4756 | 0.86 | 21.844 |
+
+### Hotend Fan
+
+**Recommend**: 4020 Sunon 21dBA 24V
+**Drop-in Replacement**: 4010 Orion 20dBA 24V
+**Quietest Recommened**: 4020 Noctua 19.6dBA 12V + Buck Converter
+
+My advice, I recommend **not** going with Noctuas for the hotend. They don't come in 24v variations, so they require a buck converter to get one to work. They also have fairly low static pressure. If quietness is desired, then I would recommend the 4020 Noctua at a bare minimum and not the 4010 Noctua. It's quieter and performs better at the cost of being twice as thick.
+
+### Parts Cooling Fan
+
+I have a [52x15 blower fan](https://www.mouser.com/ProductDetail/109BC24GC7-1) for my parts cooling. You can also get a 50x15 blower as they are also very common. This also requires you to print a new hotend cooling shroud like a petsfang, smoothfang, herome, etc.
+
+### Electronics Box (Mainboard) Fan
+
+**Recommend**: 4010 Orion 20dBA 24V Fan
+
+I originally bought [this 24v 25dBA 4010 Orion fan](https://www.mouser.com/ProductDetail/670-OD401024HB), but I should have ordered the [20 dBA variation](https://www.mouser.com/ProductDetail/OD4010-24MB). The 25dBA fan is fairly audible, but not unbearable. 20-21 is a good sweet spot. 
+
+The issue with the 25dBA Orion is that it makes a fairly loud and audible "whiny" sound. Likely due to the close proximity of the countertop, it's pretty annoying! I installed a PVC mesh fan filter between the fan and the electronics box cover and that definitely helps drown out some of the noise, but not all of it.
+
+Currently this is the loudest fan on my printer, and it'll be replaced eventually when I get around to it.
+
+### PSU Cooling Fan
+
+People report of either 60x15mm 12v or 24v fan inside the PSU. My Meanwell PSU had a 12v fan inside. I replaced it with an [92mm 12v Noctua Redux fan](https://smile.amazon.com/gp/product/B00KF7OMTI/) inside [this printed enclosure](https://www.thingiverse.com/make:709172). I haven't come across any problems with my PSU fan, and it's been super quiet. 
+
+More details of the PSU mod at my Thingiverse make: https://www.thingiverse.com/make:709172
+
+## Vibration dampening feet
+
+Design: https://www.thingiverse.com/thing:3895933
+
+I modified aeropic's half squash ball design to fit in the 2040 extrusion of the Ender. This does a phenomenal job dampening all the printer vibrations from transferring to the countertop that my printer is sitting on. I didn't notice any detrimental effects on print quality from this mod, and because the feet are screwed into the extrusion using t-nuts, it's super secure!
+
+The squash balls are moderately expensive, but do a great job as vibration dampeners! There are other designs that use entire squash balls and lift the printer higher, but I like the using these as they're more low-profile.
