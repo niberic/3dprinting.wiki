@@ -53,14 +53,24 @@ From my research, the stock fans are pretty junk, and tend to fail over the cour
 ### Hotend Fan
 
 **Recommend**: 4020 Sunon 21dBA 24V
+
 **Drop-in Replacement**: 4010 Orion 20dBA 24V
+
 **Quietest Recommened**: 4020 Noctua 19.6dBA 12V + Buck Converter
 
+The Sunon is by no means "silent", but it's the most powerful of the bunch that still remains really quiet for the performance. 
+
 My advice, I recommend **not** going with Noctuas for the hotend. They don't come in 24v variations, so they require a buck converter to get one to work. They also have fairly low static pressure. If quietness is desired, then I would recommend the 4020 Noctua at a bare minimum and not the 4010 Noctua. It's quieter and performs better at the cost of being twice as thick.
+
+My main concern of using the 4010 Noctua is the potential for heat creep due to lack of cooling. This can cause clogs during longer prints. 
 
 ### Parts Cooling Fan
 
 I have a [52x15 blower fan](https://www.mouser.com/ProductDetail/109BC24GC7-1) for my parts cooling. You can also get a 50x15 blower as they are also very common. This also requires you to print a new hotend cooling shroud like a petsfang, smoothfang, herome, etc.
+
+I usually runs mines off or anywhere between 30-60% depending on the filament I'm printing. It's quiet enough and my overhangs are decent. 
+
+Alternative solutions are to use hotend shrouds that utilize 4020 fans instead of blowers, but YMMV. 
 
 ### Electronics Box (Mainboard) Fan
 
