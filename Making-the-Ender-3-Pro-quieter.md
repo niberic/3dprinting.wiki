@@ -4,12 +4,12 @@ The stock Ender 3 Pro is moderately loud, and it's not easy to sleep in the same
 
 I tackled this in the following order:
 
-1. Mainboard
-2. Hotend Fan
-3. Parts Cooling Fan
-4. Electronics box Fan
-5. PSU Fan
-6. Vibration dampening feet
+1. [Mainboard](#mainboard)
+2. [Hotend Fan](#hotend-fan)
+3. [Parts Cooling Fan](#parts-cooling-fan)
+4. [Electronics box Fan](#electronics-box-mainboard-fan)
+5. [PSU Fan](#psu-cooling-fan)
+6. [Vibration dampening feet](#vibration-dampening-feet)
 
 My overall costs are as follows:
 
