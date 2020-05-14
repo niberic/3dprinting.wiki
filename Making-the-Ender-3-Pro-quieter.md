@@ -10,6 +10,14 @@ I tackled this in the following order:
 4. PSU Fan
 5. Vibration dampening feet
 
+My overall costs are as follows:
+
+1. EZBoard Lite v1.1 - $99
+2. Sunon 4020 Fan - $7.30
+3. Orion 4010 25dBA Fan - $10.78
+4. Noctua 92mm Redux Fan - $10.95
+5. A pack of 2-dot squash balls - $26 for 8 squash balls. $10 for 2 balls.
+
 ## Mainboard
 
 The stock mainboard is *loud*, and makes lots of robot-y printer noises when the bed and hotend moves around. The reason for this is due to the stock stepper motor drivers. A new mainboard with better drivers is an easy solution to make the printer movements much quieter. 
