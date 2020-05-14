@@ -20,6 +20,10 @@ My overall costs are as follows:
 5. Noctua 92mm Redux Fan - $10.95
 6. A pack of 2-dot squash balls - $26 for 8 squash balls. $10 for 2 balls.
 
+Room for improvement:
+
+* Replace my electronics box fan. Either with a 4010 Orion 20dBA, OR print a new electronics enclosure that can fit a larger fan + buck converter.
+
 ## Mainboard
 
 The stock mainboard is *loud*, and makes lots of robot-y printer noises when the bed and hotend moves around. The reason for this is due to the stock stepper motor drivers. A new mainboard with better drivers is an easy solution to make the printer movements much quieter. 
