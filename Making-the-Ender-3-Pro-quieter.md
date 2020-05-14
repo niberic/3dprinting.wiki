@@ -6,17 +6,19 @@ I tackled this in the following order:
 
 1. Mainboard
 2. Hotend Fan
-3. Electronics box Fan
-4. PSU Fan
-5. Vibration dampening feet
+3. Parts Cooling Fan
+4. Electronics box Fan
+5. PSU Fan
+6. Vibration dampening feet
 
 My overall costs are as follows:
 
 1. EZBoard Lite v1.1 - $99
 2. Sunon 4020 Fan - $7.30
-3. Orion 4010 25dBA Fan - $10.78
-4. Noctua 92mm Redux Fan - $10.95
-5. A pack of 2-dot squash balls - $26 for 8 squash balls. $10 for 2 balls.
+3. Sanyo-Denki 5215 Blower - $10.99
+4. Orion 4010 25dBA Fan - $10.78
+5. Noctua 92mm Redux Fan - $10.95
+6. A pack of 2-dot squash balls - $26 for 8 squash balls. $10 for 2 balls.
 
 ## Mainboard
 
