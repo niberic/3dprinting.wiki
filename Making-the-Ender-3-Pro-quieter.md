@@ -2,7 +2,7 @@
 
 The stock Ender 3 Pro is moderately loud, and it's not easy to sleep in the same room with it. I modded my E3Pro in order to make it much more bearable to be in the same room with. Its current state is a nice white noise generator, even at night.
 
-I tackled the this in the following order:
+I tackled this in the following order:
 
 1. Mainboard
 2. Hotend Fan
