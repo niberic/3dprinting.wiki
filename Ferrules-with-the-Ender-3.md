@@ -19,4 +19,4 @@ A 'better' solution would be to use ferrules like this kit: https://smile.amazon
 
 These ferrules are designed for attaching wires into screw terminals, but the non-ferrule solution is still better than the tinned wires. I went with the ferrule route just to be safe, and used the kit I linked above.
 
-![Mod](https://imgur.com/wUDBxXK)
+![Mod](https://i.imgur.com/wUDBxXK.jpg)
