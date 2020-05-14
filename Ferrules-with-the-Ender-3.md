@@ -1,4 +1,4 @@
-# Overview:
+# Overview
 
 It's also worth checking out your mainboard's terminal blocks for any melting action. An example can be found here:
 https://www.reddit.com/r/ender3/comments/cibwbf/heated_bed_screw_terminal_melted_again/
@@ -11,7 +11,7 @@ Some more reading:
 1. https://www.reddit.com/r/ender3/comments/gh6m2t/i_need_a_bit_help_im_currently_building_a/fq6r0rm?utm_source=share&utm_medium=web2x
 2. https://www.reddit.com/r/ender3/comments/b3smsj/ender_3_a_beginner_guide_on_security_mods_and/
 
-## Bare copper wires:
+## Bare copper wires
 
 Pretty straightforward to do and doesn't require any additional hardware. Post-installation, it's unlikely to happen, but be careful with moving the wires around in case you break the wires inside the terminal block.
 
@@ -39,7 +39,7 @@ After twisting together the wires together, try to feed the wires into an approp
 
 ![Crimper and different gauges](https://i.imgur.com/DD1mx2r.jpg)
 
-Each color is suited for a different gauge. I settled on the following:
+Each color is suited for a different gauge. Ideally, you would use the ferrule that is sized for your wire. I settled on the following:
 
 1. PSU +/- = Larger gray ferrule (4.0mm^2 - E4009 - 12AWG)
 2. Fan +/- = Small white ferrule (0.5mm^2 - E0508 - 22AWG)
