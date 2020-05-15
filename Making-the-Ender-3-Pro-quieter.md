@@ -26,7 +26,9 @@ Room for improvement:
 
 ## Mainboard
 
-The stock mainboard is *loud*, and makes lots of robot-y printer noises when the bed and hotend moves around. The reason for this is due to the stock stepper motor drivers. A new mainboard with better drivers is an easy solution to make the printer movements much quieter. 
+The stock printer makes lots of robot-y noises when the bed and hotend moves around. The reason for this is due to the stock stepper motor drivers. A new mainboard with better drivers is an easy solution to make the printer movements much quieter. 
+
+![EZBoard](https://i.imgur.com/F0dhplf.jpg)
 
 I opted for the [TH3D EZBoard Lite](https://www.th3dstudio.com/product/ezboard-lite/).
 
@@ -34,13 +36,23 @@ I opted for the [TH3D EZBoard Lite](https://www.th3dstudio.com/product/ezboard-l
 2. TMC 2208 stepper drivers (with support for both Stealthchop and Spreadcycle stepper modes)
 3. 32-bit CPU
 4. Filament sensor header (for TH3D EZOUT)
-5. Support for TH3D EZABL
+5. Built-in support for TH3D products like the EZABL, EZOUT, etc.
+6. Easy firmware updates via their online firmware compiling application.
 
-Popular alternatives are the SKR Mini E3.
+A popular alternative is the SKR Mini E3, which comes with TMC 2209 drivers, and is a fraction of the price (~$35-$40).
 
 Having the X and Y axis in Stealthchop nearly eliminates all movement noises from the printer! At this point, the fans are the noisiest part of the printer. I tackled those next.
 
 ## Cooling
+
+The fans for Ender 3 (and Pro) all run 24V fans, which are a different voltage compared computer case fans (12V). The one exception is the fan inside the Ender 3 Pro's Meanwell LRS-350-24 PSU. This fan is _usually_ 12V instead of 24V, and I tested my fan header inside my PSU to confirm. The label of my PSU fan also specified that it was a 12V fan.
+
+The stock fans are the following:
+
+1. Hotend - 1x 40x40x10 24V fan 
+2. Parts Cooling - 1x 40x40x10 24 blower fan
+3. Electronics Box - 1x 40x40x10 24V fan
+4. Meanwell LRS-350-24 PSU Fan - 1x 60x60x15 12V fan
 
 ### Currently used fans:
 
@@ -66,25 +78,41 @@ From my research, the stock fans are pretty junk, and tend to fail over the cour
 
 ### Hotend Fan
 
+![Sunon 4020](https://i.imgur.com/h5krssT.jpg)
+
 **Recommend**: 4020 Sunon 21dBA 24V
 
 **Drop-in Replacement**: 4010 Orion 20dBA 24V
 
-**Quietest Recommened**: 4020 Noctua 19.6dBA 12V + Buck Converter
+**Quietest Recommend**: 4020 Noctua 19.6dBA 12V + Buck Converter
 
 The Sunon is by no means "silent", but it's the most powerful of the bunch that still remains really quiet for the performance. 
 
+For what it's worth, here is a sound recording from 1ft away from my printer using a Samsung Galaxy S8's microphone pointing directly at the printer: 
+
+https://drive.google.com/file/d/1d3HIeb1muERpQUtYpTbak1tWyx20GWpi/view?usp=sharing
+
 My advice, I recommend **not** going with Noctuas for the hotend. They don't come in 24v variations, so they require a buck converter to get one to work. They also have fairly low static pressure. If quietness is desired, then I would recommend the 4020 Noctua at a bare minimum and not the 4010 Noctua. It's quieter and performs better at the cost of being twice as thick.
 
-My main concern of using the 4010 Noctua is the potential for heat creep due to lack of cooling. This can cause clogs during longer prints. 
+My main concern of using the 4010 Noctua is the potential for heat creep due to lack of cooling. This can cause clogs during longer prints. YMMV as there are people who utilize a 4010 Noctua successfully without any problems.
 
 ### Parts Cooling Fan
 
+![5215 Blower](https://i.imgur.com/ib3kUG7.jpg)
+
 I have a [52x15 blower fan](https://www.mouser.com/ProductDetail/109BC24GC7-1) for my parts cooling. You can also get a 50x15 blower as they are also very common. This also requires you to print a new hotend cooling shroud like a petsfang, smoothfang, herome, etc.
 
-I usually runs mines off or anywhere between 30-60% depending on the filament I'm printing. It's quiet enough and my overhangs are decent. 
+I usually run mines anywhere between 0-60% depending on the filament I'm printing. It's quiet enough and my overhangs are decent. 
 
 Alternative solutions are to use hotend shrouds that utilize 4020 fans instead of blowers, but YMMV. 
+
+More fan recording sounds from 1ft away with the hotend fan on and the 5215 blower at different fan speeds using a Samsung Galaxy S8's microphone:
+
+1. [30 fan speed](https://drive.google.com/open?id=1036cyRqDsdLjnCp9G_bqjv93xILRpk3i)
+2. [50 fan speed](https://drive.google.com/open?id=1l1QESph_UFTFkWvpY8BZ1hh11Bs_avHp)
+3. [70 fan speed](https://drive.google.com/open?id=1YQhcVUe9VSsXVZVG4k0YyZqsblS94RWY)
+4. [90 fan speed](https://drive.google.com/open?id=1ED9KCk14_GMMn5PgycRg9jUIBHcOw9SO)
+5. [100 fan speed](https://drive.google.com/open?id=1vBvuwiJWuKm_iWYZFlFCXlR2qP0XgNNE)
 
 ### Electronics Box (Mainboard) Fan
 
@@ -98,11 +126,15 @@ Currently this is the loudest fan on my printer, and it'll be replaced eventuall
 
 ### PSU Cooling Fan
 
+![92MM Psu Mod](https://i.imgur.com/PrmmrKM.jpg)
+
 People report of either 60x15mm 12v or 24v fan inside the PSU. My Meanwell PSU had a 12v fan inside. I replaced it with an [92mm 12v Noctua Redux fan](https://smile.amazon.com/gp/product/B00KF7OMTI/) inside [this printed enclosure](https://www.thingiverse.com/make:709172). I haven't come across any problems with my PSU fan, and it's been super quiet. 
 
 More details of the PSU mod at my Thingiverse make: https://www.thingiverse.com/make:709172
 
 ## Vibration dampening feet
+
+![Vibration Feet](https://i.imgur.com/WoQYXnB.jpg)
 
 Design: https://www.thingiverse.com/thing:3895933
 
