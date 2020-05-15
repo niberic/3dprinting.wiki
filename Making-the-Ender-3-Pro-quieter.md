@@ -133,6 +133,8 @@ People report of either 60x15mm 12v or 24v fan inside the PSU. My Meanwell PSU h
 
 More details of the PSU mod at my Thingiverse make: https://www.thingiverse.com/make:709172
 
+**IMPORTANT** Messing around inside a PSU is incredibly dangerous and you should be *very* careful with replacing the PSU fan. **Do not** drop anything metallic inside, or accidentally bridge a connection using a screw driver. You can very easily hurt yourself or damage the PSU if you're not careful. Realistically, it only involves you removing the stock fan and plugging in a new one, but it's still important to be very careful!
+
 ## Vibration dampening feet
 
 ![Vibration Feet](https://i.imgur.com/WoQYXnB.jpg)
