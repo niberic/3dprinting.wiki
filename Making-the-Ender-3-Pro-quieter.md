@@ -147,11 +147,11 @@ The squash balls are moderately expensive, but do a great job as vibration dampe
 
 ## How to install new fans
 
-This is up to you and what you're comfortable with. All the fans I bought came with bare leads (besides the Noctua redux fan), so it required me to do some sort of crimp or soldering job. 
+This is up to you and what you're comfortable with. All the fans I bought came with bare leads (besides the Noctua redux fan), so it required me to do some sort of crimp or soldering job. The below is what I did, and includes a little bit of research I did into alternative solutions. There are plenty of different ways to go about this!
 
 ### Crimping route
 
-A way to go about crimping is to crimp 2.54 JST-XH connectors using a crimping tool like the Engineers PA-09. I used the following kits/tools to do this:
+A way to go about crimping is to crimp 2.54 JST-XH connectors using a crimping tool like the Engineers PA-09. To make my hotend and parts cooling fans hot-swappable, I crimped them with 2.5mm JST-SM connectors, which lock into eachother securely. An alternative to JST connectors would be to use DuPont connectors. I used the following kits/tools to do this:
 
 |  Part | Item | Price Paid | User Notes |
 | --- | --- | --- | --- |
@@ -170,4 +170,3 @@ An alternative solution is to use various different butt connectors like the one
 [Heat shrink butt connectors](https://smile.amazon.com/Sopoby-Connectors-Electrical-Waterproof-Automotive/dp/B01DPS8DPM/)
 
 [UY-IDC Butt connectors](https://smile.amazon.com/UY-3M-Scotchlok-Butt-Connector-Pack/dp/B01K3HZ2IO/)
-
