@@ -11,6 +11,10 @@ I tackled this in the following order:
 5. [PSU Fan](#psu-cooling-fan)
 6. [Vibration dampening feet](#vibration-dampening-feet)
 
+IMO, A rough order in terms of impact of each change:
+
+Mainboard >>> Hotend fan = Electronics fan > Parts Cooling = PSU > Vibration Feet
+
 My overall costs are as follows:
 
 1. EZBoard Lite v1.1 - $99
