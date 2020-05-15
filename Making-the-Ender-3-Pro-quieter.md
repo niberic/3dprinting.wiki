@@ -108,11 +108,12 @@ Alternative solutions are to use hotend shrouds that utilize 4020 fans instead o
 
 More fan recording sounds from 1ft away with the hotend fan on and the 5215 blower at different fan speeds using a Samsung Galaxy S8's microphone:
 
-1. [30 fan speed](https://drive.google.com/open?id=1036cyRqDsdLjnCp9G_bqjv93xILRpk3i)
-2. [50 fan speed](https://drive.google.com/open?id=1l1QESph_UFTFkWvpY8BZ1hh11Bs_avHp)
-3. [70 fan speed](https://drive.google.com/open?id=1YQhcVUe9VSsXVZVG4k0YyZqsblS94RWY)
-4. [90 fan speed](https://drive.google.com/open?id=1ED9KCk14_GMMn5PgycRg9jUIBHcOw9SO)
-5. [100 fan speed](https://drive.google.com/open?id=1vBvuwiJWuKm_iWYZFlFCXlR2qP0XgNNE)
+1. [0 fan speed. Only hotend (4020 Sunon)](https://drive.google.com/open?id=1d3HIeb1muERpQUtYpTbak1tWyx20GWpi)
+2. [30 fan speed](https://drive.google.com/open?id=1036cyRqDsdLjnCp9G_bqjv93xILRpk3i)
+3. [50 fan speed](https://drive.google.com/open?id=1l1QESph_UFTFkWvpY8BZ1hh11Bs_avHp)
+4. [70 fan speed](https://drive.google.com/open?id=1YQhcVUe9VSsXVZVG4k0YyZqsblS94RWY)
+5. [90 fan speed](https://drive.google.com/open?id=1ED9KCk14_GMMn5PgycRg9jUIBHcOw9SO)
+6. [100 fan speed](https://drive.google.com/open?id=1vBvuwiJWuKm_iWYZFlFCXlR2qP0XgNNE)
 
 ### Electronics Box (Mainboard) Fan
 
