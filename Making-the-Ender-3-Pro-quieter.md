@@ -144,3 +144,30 @@ Design: https://www.thingiverse.com/thing:3895933
 I modified aeropic's half squash ball design to fit in the 2040 extrusion of the Ender. This does a phenomenal job dampening all the printer vibrations from transferring to the countertop that my printer is sitting on. I didn't notice any detrimental effects on print quality from this mod, and because the feet are screwed into the extrusion using t-nuts, it's super secure!
 
 The squash balls are moderately expensive, but do a great job as vibration dampeners! There are other designs that use entire squash balls and lift the printer higher, but I like the using these as they're more low-profile.
+
+## How to install new fans
+
+This is up to you and what you're comfortable with. All the fans I bought came with bare leads (besides the Noctua redux fan), so it required me to do some sort of crimp or soldering job. 
+
+### Crimping route
+
+A way to go about crimping is to crimp 2.54 JST-XH connectors using a crimping tool like the Engineers PA-09. I used the following kits/tools to do this:
+
+|  Part | Item | Price Paid | User Notes |
+| --- | --- | --- | --- |
+|  Wiring Connectors | [2.54mm JST-XH Connectors Hilitchi 2/3/4/5 Pin JST-XH connector kit](https://smile.amazon.com/gp/product/B015Y6JOUG/ "2.54mm JST-XH Connectors Hilitchi 2/3/4/5 Pin JST-XH connector kit") | $10.69 | Mainboard/fan connectors |
+|  Wiring Connectors | [2.5mm JST-SM Connectors:](https://smile.amazon.com/gp/product/B0188IN930/ "2.5mm JST-SM Connectors:") | $7.99 | Used for hotend fans to make them hot swappable. Can also use DuPont connectors. |
+|  Wiring Tools | [Engineers PA-09 for AWG32-20 Wires](https://smile.amazon.com/gp/product/B07QM9X536/ "Engineers PA-09 for AWG32-20 Wires") | $45.90 | Can be replaced with cheaper alternatives. |
+
+### Soldering route
+
+A more permanent solution is to splice and solder the old fan cable wires to the new ones. This is a pretty straightforward soldering job if you're comfy with small gauge wires.
+
+### Soldering alternative - Butt connectors
+
+An alternative solution is to use various different butt connectors like the ones below. They look pretty easy to do, with one requiring a heat gun, while the other requires a pair of pliers. Note these are only examples of the type of connectors you can use. More research should be done!
+
+[Heat shrink butt connectors](https://smile.amazon.com/Sopoby-Connectors-Electrical-Waterproof-Automotive/dp/B01DPS8DPM/)
+
+[UY-IDC Butt connectors](https://smile.amazon.com/UY-3M-Scotchlok-Butt-Connector-Pack/dp/B01K3HZ2IO/)
+
