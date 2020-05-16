@@ -2,6 +2,8 @@
 
 The stock Ender 3 Pro is moderately loud, and it's not easy to sleep in the same room with it. I modded my E3Pro in order to make it much more bearable to be in the same room with. Its current state is a nice white noise generator, even at night.
 
+**Disclaimer**, this is purely how I went about doing this and I wanted to share with the community some of my notes that I took along the way. There are plenty of different ways of making your printer quieter and I hope this will help nudge someone into the right direction with some of the ideas I came up with.
+
 I tackled this in the following order:
 
 1. [Mainboard](#mainboard)
@@ -28,11 +30,12 @@ Room for improvement:
 
 * Replace my electronics box fan. Either with a 4010 Orion 20dBA, OR print a new electronics enclosure that can fit a larger fan + buck converter.
 
+---
 ## Mainboard
 
 The stock printer makes lots of robot-y noises when the bed and hotend moves around. The reason for this is due to the stock stepper motor drivers. A new mainboard with better drivers is an easy solution to make the printer movements much quieter. 
 
-![EZBoard](https://i.imgur.com/F0dhplf.jpg)
+[EZBoard](https://i.imgur.com/F0dhplf.jpg)
 
 I opted for the [TH3D EZBoard Lite](https://www.th3dstudio.com/product/ezboard-lite/).
 
@@ -47,6 +50,7 @@ A popular alternative is the SKR Mini E3, which comes with TMC 2209 drivers, and
 
 Having the X and Y axis in Stealthchop nearly eliminates all movement noises from the printer! At this point, the fans are the noisiest part of the printer. I tackled those next.
 
+---
 ## Cooling
 
 The fans for Ender 3 (and Pro) all run 24V fans, which are a different voltage compared computer case fans (12V). The one exception is the fan inside the Ender 3 Pro's Meanwell LRS-350-24 PSU. This fan is _usually_ 12V instead of 24V, and I tested my fan header inside my PSU to confirm. The label of my PSU fan also specified that it was a 12V fan.
@@ -60,7 +64,7 @@ The stock fans are the following:
 
 ### Currently used fans:
 
-|  Part | Item | Price | Item Notes | Picture | User Notes |
+|  Part | Item | Price Paid | Item Notes | Picture | User Notes |
 | --- | --- | --- | --- | --- | --- |
 |  Fan - Hotend | [4020 Sunon 21 dBA 24V fan](https://www.mouser.com/ProductDetail/369-MF40202V21UA99 "4020 Sunon 21 dBA 24V fan") | $7.30 | MFR#: MF40202V2-1000U-A99 | https://imgur.com/h5krssT | Pretty quiet, lots of air flow. Requires 4020 compatible hotend shroud. |
 |  Fan - Parts Cooling | [5215 Sanyo Denki 24V fan](https://www.mouser.com/ProductDetail/109BC24GC7-1 "5215 Sanyo Denki 24V fan") | $10.99 | MFR#: 109BC24GC7-1 | https://imgur.com/ib3kUG7 | Lots of air flow. Fits 5015 hotend shrouds without a problem. |
@@ -82,13 +86,13 @@ From my research, the stock fans are pretty junk, and tend to fail over the cour
 
 ### Hotend Fan
 
-![Sunon 4020](https://i.imgur.com/h5krssT.jpg)
+[Sunon 4020](https://i.imgur.com/h5krssT.jpg)
 
 **Recommend**: 4020 Sunon 21dBA 24V
 
 **Drop-in Replacement**: 4010 Orion 20dBA 24V
 
-**Quietest Recommend**: 4020 Noctua 19.6dBA 12V + Buck Converter
+**Quietest Recommend**: 4020 Noctua 14.9dBA 12V + Buck Converter
 
 The Sunon is by no means "silent", but it's the most powerful of the bunch that still remains really quiet for the performance. 
 
@@ -96,13 +100,17 @@ For what it's worth, here is a sound recording from 1ft away from my printer usi
 
 https://drive.google.com/file/d/1d3HIeb1muERpQUtYpTbak1tWyx20GWpi/view?usp=sharing
 
-My advice, I recommend **not** going with Noctuas for the hotend. They don't come in 24v variations, so they require a buck converter to get one to work. They also have fairly low static pressure. If quietness is desired, then I would recommend the 4020 Noctua at a bare minimum and not the 4010 Noctua. It's quieter and performs better at the cost of being twice as thick.
+Noctua or no Noctua is hotly debated here, so it's up to you to make a decision! I listed the specs up above so you can make a more informed choice. In my opinion, I recommend not going with Noctuas for the hotend. They don't come in 24v variations, so they require a buck converter to get one to work. I personally didn't want to install a buck converter, and I wanted to keep the wiring simple. They also have slightly lower static pressure (but not by much!). 
 
-My main concern of using the 4010 Noctua is the potential for heat creep due to lack of cooling. This can cause clogs during longer prints. YMMV as there are people who utilize a 4010 Noctua successfully without any problems.
+If bottom-line quietness is desired, then I would recommend the 4020 Noctua at a bare minimum and not the 4010 Noctua. It's quieter and performs better at the cost of being twice as thick.
+
+My main concern of using the 4010 Noctua is the potential for heat creep due to lack of cooling. This can potentially cause clogs during longer prints, that can be difficult to troubleshoot. YMMV as there are people who use a 4010 Noctua successfully without any problems. 
+
+If I could find the specs for the stock Ender 3 Fans, then I would love to compare those to the 4010 Noctua to see how the Noctua stacks up! I really couldn't find any information besides that they're 4010 generic fans, so I cannot comfortably recommend a 4010 Noctua as a replacement. Again, highly YMMV here, and you're welcome to disregard short blurb here. =D
 
 ### Parts Cooling Fan
 
-![5215 Blower](https://i.imgur.com/ib3kUG7.jpg)
+[5215 Blower](https://i.imgur.com/ib3kUG7.jpg)
 
 I have a [52x15 blower fan](https://www.mouser.com/ProductDetail/109BC24GC7-1) for my parts cooling. You can also get a 50x15 blower as they are also very common. This also requires you to print a new hotend cooling shroud like a petsfang, smoothfang, herome, etc.
 
@@ -131,7 +139,7 @@ Currently this is the loudest fan on my printer, and it'll be replaced eventuall
 
 ### PSU Cooling Fan
 
-![92MM Psu Mod](https://i.imgur.com/PrmmrKM.jpg)
+[92MM Psu Mod](https://i.imgur.com/PrmmrKM.jpg)
 
 People report of either 60x15mm 12v or 24v fan inside the PSU. My Meanwell PSU had a 12v fan inside. I replaced it with an [92mm 12v Noctua Redux fan](https://smile.amazon.com/gp/product/B00KF7OMTI/) inside [this printed enclosure](https://www.thingiverse.com/make:709172). I haven't come across any problems with my PSU fan, and it's been super quiet. 
 
@@ -139,9 +147,10 @@ More details of the PSU mod at my Thingiverse make: https://www.thingiverse.com/
 
 **IMPORTANT** Messing around inside a PSU is incredibly dangerous and you should be *very* careful with replacing the PSU fan. **Do not** drop anything metallic inside, or accidentally bridge a connection using a screw driver. You can very easily hurt yourself or damage the PSU if you're not careful. Realistically, it only involves you removing the stock fan and plugging in a new one, but it's still important to be very careful!
 
+---
 ## Vibration dampening feet
 
-![Vibration Feet](https://i.imgur.com/WoQYXnB.jpg)
+[Vibration Feet](https://i.imgur.com/WoQYXnB.jpg)
 
 Design: https://www.thingiverse.com/thing:3895933
 
@@ -149,6 +158,7 @@ I modified aeropic's half squash ball design to fit in the 2040 extrusion of the
 
 The squash balls are moderately expensive, but do a great job as vibration dampeners! There are other designs that use entire squash balls and lift the printer higher, but I like the using these as they're more low-profile.
 
+---
 ## How to install new fans
 
 This is up to you and what you're comfortable with. All the fans I bought came with bare leads (besides the Noctua redux fan), so it required me to do some sort of crimp or soldering job. The below is what I did, and includes a little bit of research I did into alternative solutions. There are plenty of different ways to go about this!
@@ -174,3 +184,7 @@ An alternative solution is to use various different butt connectors like the one
 [Heat shrink butt connectors](https://smile.amazon.com/Sopoby-Connectors-Electrical-Waterproof-Automotive/dp/B01DPS8DPM/)
 
 [UY-IDC Butt connectors](https://smile.amazon.com/UY-3M-Scotchlok-Butt-Connector-Pack/dp/B01K3HZ2IO/)
+
+# Closing thoughts
+
+Hope this helps someone! Pardon any formatting errors. 
