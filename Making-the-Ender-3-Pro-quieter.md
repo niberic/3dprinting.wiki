@@ -2,7 +2,7 @@
 
 The stock Ender 3 Pro is moderately loud, and it's not easy to sleep in the same room with it. I modded my E3Pro in order to make it much more bearable to be in the same room with. Its current state is a nice white noise generator, even at night.
 
-[Here's a picture of my relatively quiet Ender 3 Pro!](https://imgur.com/yj3d0O7)
+![Here's a picture of my relatively quiet Ender 3 Pro!](https://i.imgur.com/yj3d0O7.jpg)
 
 **Disclaimer**, this is purely how I went about doing this and I wanted to share with the community some of my notes that I took along the way. There are plenty of different ways of making your printer quieter and I hope this will help nudge someone into the right direction with some of the ideas I came up with. Also, the "loudness" of this setup is subjective to your own sense of hearing, and how sensitive you are to the fan noise. While I'm pretty satisfied with the noise my printer generates, it can be a smidge too loud for your liking! Feel free to disagree with me with my choice of fans and mods as well!
 
@@ -37,7 +37,7 @@ Room for improvement:
 
 The stock printer makes lots of robot-y noises when the bed and hotend moves around. The reason for this is due to the stock stepper motor drivers. A new mainboard with better drivers is an easy solution to make the printer movements much quieter. 
 
-[EZBoard](https://i.imgur.com/F0dhplf.jpg)
+![EZBoard](https://i.imgur.com/F0dhplf.jpg)
 
 I opted for the [TH3D EZBoard Lite](https://www.th3dstudio.com/product/ezboard-lite/).
 
@@ -101,7 +101,7 @@ Conversion factors of note:
 
 ### Hotend Fan
 
-[Sunon 4020](https://i.imgur.com/h5krssT.jpg)
+![Sunon 4020](https://i.imgur.com/h5krssT.jpg)
 
 **Recommend**: [4020 Sunon MF40202V2-1000U-A99 21dBA 24V](https://www.mouser.com/ProductDetail/369-MF40202V21UA99)
 
@@ -127,7 +127,7 @@ If I could find the specs for the stock Ender 3 Fans, then I would love to compa
 
 ### Parts Cooling Fan
 
-[5215 Blower](https://i.imgur.com/ib3kUG7.jpg)
+![5215 Blower](https://i.imgur.com/ib3kUG7.jpg)
 
 I have a [Sanyo Denki 109BC24GC7-1 5215 blower fan](https://www.mouser.com/ProductDetail/109BC24GC7-1) for my parts cooling. You can also get a **5015 blower** as they are also very common, and are the "standard" size that most hotend shrouds support. This also requires you to print a new hotend cooling shroud like a petsfang, smoothfang, herome, hydra, etc. My 5215 blower fit inside a smoothfang and hangtight's creality hotend shroud with no problems.
 
@@ -173,7 +173,7 @@ Plenty of alternatives here, many of which involve printing a new electronics bo
 
 **IMPORTANT** Messing around inside a PSU is **incredibly dangerous** and you should be *very* careful with replacing the PSU fan. **Do not** drop anything metallic inside, or accidentally bridge a connection using a screw driver. You can very easily hurt yourself or damage the PSU if you're not careful. Realistically, it only involves you removing the stock fan and plugging in a new one, but it's still important to **be very careful**!
 
-[92MM Psu Mod](https://imgur.com/PrmmrKM)
+![92MM Psu Mod](https://i.imgur.com/PrmmrKM.jpg)
 
 People report of either 60x15mm 12v or 24v fan inside the PSU. My Ender 3 Pro's Meanwell PSU had a **12v** fan inside. I replaced it with a [92mm 12v Noctua Redux fan](https://smile.amazon.com/gp/product/B00KF7OMTI/) inside [this printed enclosure](https://www.thingiverse.com/make:709172). I haven't had any problems with my PSU fan, and it's been super quiet! 
 
@@ -205,7 +205,7 @@ For the fan, since the factory fan connector uses 3 pins, I crimped on a 2.54mm 
 ---
 ## Vibration dampening feet
 
-[Vibration Feet](https://i.imgur.com/WoQYXnB.jpg)
+![Vibration Feet](https://i.imgur.com/WoQYXnB.jpg)
 
 Design: https://www.thingiverse.com/thing:3895933
 
@@ -232,7 +232,7 @@ This is up to you and what you're comfortable with. All the fans I bought came w
 
 **Black** -> Ground
 
-[Wiring Diagram](https://imgur.com/3AlkHNM)
+![Wiring Diagram](https://i.imgur.com/3AlkHNM.jpg)
 
 
 [**Updated 5/26/20**] The Ender 3's stock parts cooling fan cables are yellow and blue:
@@ -241,7 +241,7 @@ This is up to you and what you're comfortable with. All the fans I bought came w
 
 **Blue** -> Ground = *Black*
 
-[Parts cooling fan JST-SM picture](https://imgur.com/6z17MR2)
+![Parts cooling fan JST-SM picture](https://i.imgur.com/6z17MR2.jpg)
 
 A way to go about crimping is to crimp 2.54 JST-XH connectors using a crimping tool like the Engineers PA-09. To make my hotend and parts cooling fans hot-swappable, I crimped them with 2.5mm JST-SM connectors, which lock into eachother securely. An alternative to JST connectors would be to use DuPont connectors. I used the following kits/tools to do this:
 
