@@ -27,15 +27,15 @@ Pretty straightforward to do and doesn't require any additional hardware. Post-i
 
 A 'better' solution would be to use ferrules like this kit: https://smile.amazon.com/gp/product/B07K17VDF2/
 
-These ferrules are designed for attaching wires into screw terminals, but the non-ferrule solution is still better than the tinned wires. I went with the ferrule route just to be safe, and used the kit I linked above.
+These ferrules are designed for attaching wires into screw terminals, but the non-ferrule solution is still better than the tinned wires. I went with the ferrule route just to be safe, and used the kit I linked above. You can substitute this kit with any other kit!
 
 ![Mod](https://i.imgur.com/wUDBxXK.jpg)
 
 [Album with more pictures](https://imgur.com/a/h08gpYu)
 
-Installation is similar to the easy method except it deviates from step 6.
+Installation is similar to the easy method except it deviates from step 4.
 
-After twisting together the wires together, try to feed the wires into an appropriately sized ferrule. You want to find the ferrule that lets fairly easily feed all the wires into, but also have the least amount of empty space. If you use too large of a ferrule, then the wires will be too loose and likely won't be a good crimp. Additionally, you want amount of the exposed wire to be roughly the length of the silver barrel of the ferrule. It's fine if it's a little too long, as you can use flush cutters to clean up after you crimp the connector.
+After exposing some copper wire, you want to find the ferrule size that lets you fairly easily feed all the wires into, but also have the least amount of empty space. If you use too large of a ferrule, then the wires can be too loose and likely won't be a good crimp. Additionally, you want amount of the exposed wire to be roughly the length of the silver barrel of the ferrule. It's fine if it's a little too long, as you can use flush cutters to clean up after you crimp the connector.
 
 ![Crimper and different gauges](https://i.imgur.com/DD1mx2r.jpg)
 
@@ -48,10 +48,12 @@ Each color is suited for a different gauge. Ideally, you would use the ferrule t
 
 Basic steps:
 
-1. Feed the twisted copper cables into the ferrule.
+1. Feed the copper cables into the ferrule (make sure all the wires fit inside the barrel!).
 2. Use the included ferrule crimper to crimp the ferrule.
-3. Assuming all goes right, the wires should be tightly packed inside a rectangular ferrule now.
+3. Assuming all goes right, the wires should be tightly packed inside a rectangular ferrule now. You can give the crimp a little tug and it shouldn't come off.
 4. If you exposed a bit too much wire, cut off any excess copper wires at the tip of the ferrule wire flush cutters.
 5. Install back into the screw terminal.
 6. Tighten down terminal screws. Unlike the bare copper wires, because we used ferrules, we can crank down on the terminal screws until it's nice and snug.
 7. Done!
+
+Here's an example video showing how to do all this: https://youtu.be/sMFFzpzKhFg?t=443
